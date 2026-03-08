@@ -1,0 +1,153 @@
+
+Create a modern SaaS-style landing page design for a company called NorthBridge Digital.
+
+NorthBridge Digital is a step-by-step digital business progression platform that helps beginners move from setup to growth to scalable systems without confusion.
+
+The landing page should look like a high-end technology startup website, similar to premium SaaS platforms.
+
+Design style requirements:
+
+• Dark theme with deep navy / blue gradient background
+• Clean glassmorphism or soft gradient cards
+• Modern sans-serif typography
+• Large bold hero headline
+• Subtle glow buttons and smooth UI spacing
+• Professional startup aesthetic similar to modern SaaS dashboards
+• Sections separated with soft shadows and rounded cards
+• Dashboard UI mockups showing analytics, progress systems, and workflow tools
+
+The design should feel like a premium technology platform, not a cheap course website.
+
+Use a layout similar to high-end SaaS landing pages with clear sections and modern UI.
+
+⸻
+
+PAGE STRUCTURE
+
+Build the landing page with the following sections in this order.
+
+⸻
+
+HERO SECTION
+
+Headline:
+
+Build Your Digital Business Step-by-Step
+
+Subheadline:
+
+NorthBridge Digital helps beginners move from setup to growth to scalable systems using guided frameworks, automation tools, and structured learning paths.
+
+Buttons:
+
+Start Building
+See How It Works
+
+Include a dashboard preview mockup showing a digital platform with progress tracking and analytics.
+
+⸻
+
+THE PROBLEM SECTION
+
+Headline:
+
+Most People Start Online Businesses the Wrong Way
+
+Text:
+
+Many beginners buy courses or watch endless videos but still don’t know what to do next.
+
+They struggle with:
+
+• choosing the right platform
+• creating a professional online presence
+• building an audience
+• turning their effort into real systems
+
+NorthBridge Digital removes confusion by guiding users step-by-step through the entire process.
+
+⸻
+
+THE NORTHBRIDGE FRAMEWORK SECTION
+
+Show three cards representing the progression system.
+
+Foundation
+Set up your digital business identity and platform correctly.
+
+Growth
+Build visibility, content strategy, and audience traffic.
+
+Scale
+Turn your platform into structured systems using automation and digital assets.
+
+Each stage should be displayed as a clean card with an icon and description.
+
+⸻
+
+HOW THE PLATFORM WORKS SECTION
+
+Step 1
+Choose your platform and set up your digital foundation.
+
+Step 2
+Build your online presence using structured content strategies.
+
+Step 3
+Deploy scalable systems that grow your digital business.
+
+Use a simple step-by-step layout.
+
+⸻
+
+PLATFORM PREVIEW SECTION
+
+Show a mock dashboard UI that includes:
+
+• progress tracker
+• step completion system
+• analytics graphs
+• digital product workflow
+
+This should look like a professional SaaS platform interface.
+
+⸻
+
+FINAL CALL TO ACTION SECTION
+
+Headline:
+
+Start Building Your Digital Business Today
+
+Text:
+
+Join NorthBridge Digital and follow a structured path from beginner setup to scalable systems.
+
+Button:
+
+Get Started
+
+⸻
+
+FOOTER
+
+NorthBridge Digital
+Framework | How It Works | Platform | Resources | Support
+
+© 2026 NorthBridge Digital
+
+⸻
+
+DESIGN DETAILS
+
+The landing page must look like a premium tech startup, not a basic course site.
+
+Use:
+
+• dark blue gradients
+• glowing buttons
+• clean UI spacing
+• modern SaaS dashboard visuals
+• rounded cards with subtle shadows
+
+The layout should feel similar to modern SaaS websites used by technology platforms.
