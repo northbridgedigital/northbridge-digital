@@ -1,0 +1,87 @@
+Improve the NorthBridge Digital landing page by adding two new sections and refining the existing layout.
+
+Maintain the same dark blue premium SaaS design style already used on the site.
+
+Use clean spacing, glassmorphism cards, soft gradients, and a modern tech startup aesthetic.
+
+Do NOT redesign the entire site. Only improve it.
+
+---
+
+SECTION 1: SYSTEM WORKFLOW DIAGRAM
+
+Add a new section titled:
+
+"How the Digital System Works"
+
+This section should visually show the NorthBridge Digital workflow using a horizontal pipeline diagram.
+
+Display the following stages connected with arrows:
+
+Traffic → Audience → Digital Product → Automation → Scalable System
+
+Each stage should be displayed in a rounded card with a simple icon and short description.
+
+Traffic
+Platforms like TikTok, YouTube, Instagram, and X attract attention.
+
+Audience
+Content builds trust and attracts followers.
+
+Digital Product
+A digital asset or resource provides value and solves a problem.
+
+Automation
+Systems handle delivery, onboarding, and follow-ups automatically.
+
+Scalable System
+The business operates through repeatable systems rather than manual work.
+
+Design the workflow with glowing connecting lines or arrows between each stage to visually represent progression.
+
+---
+
+SECTION 2: TRUST / AUTHORITY SECTION
+
+Add a section titled:
+
+"Why NorthBridge Digital Exists"
+
+Text:
+
+Most beginners struggle online because they start without a clear system. They jump between courses, strategies, and platforms without knowing what steps actually matter.
+
+NorthBridge Digital was built to remove confusion and guide beginners step-by-step through the process of building a real digital business.
+
+Instead of random information, the platform provides a structured progression path from foundation to growth to scalable systems.
+
+Display this text inside a clean centered card with subtle glass effect styling.
+
+---
+
+SECTION 3: CTA REFINEMENT
+
+Improve the final call-to-action section.
+
+Headline:
+Start Building Your Digital Business the Right Way
+
+Subtext:
+Follow a structured path from setup to scalable systems with NorthBridge Digital.
+
+Button text:
+Start Building
+
+Ensure the CTA button has a glowing blue gradient and hover animation.
+
+---
+
+LAYOUT RULES
+
+Maintain consistent section spacing and modern SaaS layout.
+
+Use smooth transitions between sections.
+
+Ensure the design remains responsive for mobile and desktop.
+
+Do not change the existing hero section or framework section structure.
