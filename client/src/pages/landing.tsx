@@ -627,11 +627,11 @@ function CTASection() {
       >
         <motion.div variants={fadeUp} className="p-10 md:p-16 rounded-2xl border border-white/10 bg-gradient-to-b from-slate-800/50 to-slate-900/50 backdrop-blur-sm">
           <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight" data-testid="text-cta-headline">
-            Start Building Your Digital Business{" "}
-            <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Today</span>
+            Start Your Digital Business the{" "}
+            <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Right Way</span>
           </h2>
           <p className="mt-4 text-base text-slate-400 max-w-lg mx-auto leading-relaxed">
-            Join NorthBridge Digital and follow a structured path from beginner setup to scalable systems.
+            NorthBridge Digital gives beginners a clear, structured path from setup to growth to scalable systems.
           </p>
           <div className="mt-8">
             <Button size="lg" className="shadow-lg shadow-blue-500/25" data-testid="button-cta-get-started">
@@ -649,11 +649,17 @@ function Footer() {
     <footer className="relative border-t border-white/5 py-12" data-testid="footer">
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="flex items-center gap-2">
-            <div className="w-7 h-7 rounded-md bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center">
-              <Layers className="w-3.5 h-3.5 text-white" />
+          <div className="flex flex-col items-center md:items-start gap-2">
+            <div className="flex items-center gap-2">
+              <div className="w-7 h-7 rounded-md bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center">
+                <Layers className="w-3.5 h-3.5 text-white" />
+              </div>
+              <span className="font-semibold text-white">NorthBridge Digital</span>
             </div>
-            <span className="font-semibold text-white">NorthBridge Digital</span>
+
+            <p className="text-sm text-slate-400 mt-2 text-center md:text-left max-w-md leading-relaxed">
+              NorthBridge Digital is a step-by-step digital business platform designed to help beginners build, grow, and scale online systems.
+            </p>
           </div>
           <div className="flex items-center gap-6 flex-wrap justify-center">
             {["Framework", "How It Works", "Platform", "Resources", "Support"].map((item) => (
@@ -664,7 +670,9 @@ function Footer() {
           </div>
         </div>
         <div className="mt-8 pt-6 border-t border-white/5 text-center">
-          <p className="text-xs text-slate-600" data-testid="text-copyright">2026 NorthBridge Digital</p>
+          <p className="text-sm text-slate-500" data-testid="text-copyright">
+            © 2026 NorthBridge Digital. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
